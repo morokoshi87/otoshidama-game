@@ -1,0 +1,25 @@
+{
+  "id": "./index2.html",
+  "name": "お年玉ゲームランド",
+  "short_name": "お年玉ゲーム",
+  "start_url": "./index2.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#151d32",
+  "theme_color": "#151d32",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
